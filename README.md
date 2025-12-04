@@ -21,25 +21,19 @@ Focused on becoming a **Mid-Level Backend Developer** with .NET Core, APIs, and 
 
 ## 🧩 Key Projects
 
+### 🔹 DVLD – License Workflow Management 
+Handles license renew, replace, retake, and exam workflows.  
+**Tech:** C#, SQL Server, WinForms  
+🔗 **Repo:** https://github.com/randamohammed/DVLD_Project-
+
+---
+
+
 ### 🔹 FatoraX – Billing & Invoice Management System  
 **✔ Full WinForms Desktop Application**  
 **✔ Reporting, Customers, Payments, Excel Export**  
 **Tech:** C#, .NET, SQL Server, ADO.NET  
-🔗 **Repo:** https://github.com/randamohammed/FatoraX  
-
----
-
-### 🔹 DVLD – License Workflow Management (Prototype)  
-Handles license renew, replace, retake, and exam workflows.  
-**Tech:** C#, SQL Server, WinForms  
-🔗 **Repo:** (Add Link)
-
----
-
-### 🔹 CSV → Excel Converter  
-Reads CSV files and exports clean Excel reports using EPPlus.  
-**Tech:** C#, WinForms, EPPlus  
-🔗 **Repo:** (Add Link)
+🔗 **Repo:** https://github.com/randamohammed/FatoraX
 
 ---
 
@@ -64,14 +58,6 @@ Reads CSV files and exports clean Excel reports using EPPlus.
   <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white"/>
 </p>
 
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=randamohammed&show_icons=true&theme=tokyonight" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=randamohammed&layout=compact&theme=tokyonight" height="150"/>
-</p>
 
 ---
 
